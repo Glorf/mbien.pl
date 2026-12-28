@@ -16,10 +16,5 @@ I've graduated from [PUT Poznań](https://www.put.poznan.pl/) with BSc in Comput
 
 ## In industry
 
-I've worked in industry previously on the positions of Backend Developer, Fullstack, DevOps Engineer and Cloud Engineer. Since September 2021, I work in [Allegro.pl ML Research lab](https://ml.allegro.tech/) as full-time ML Researcher to synchronize my academic research with the daily work duties.
+I've worked in industry previously on the positions of Backend Developer, Fullstack, DevOps Engineer, Cloud Engineer and Research Engineer. Since March 2024, I work in NVIDIA Frontier AI Evaluation lab, where I'm working on [NeMo Evaluator](https://github.com/NVIDIA-NeMo/evaluator) and [NeMo Gym](https://github.com/NVIDIA-NeMo/Gym) among others.
 
-In the meantime, I co-founded a startup called [Epicer](https://epicer.co) - a cooking recipe generator based on the generative models. Our solution was selected to participate in 2022 edition of [Startup Impact Program](https://kozminskihub.com/startup-impact-program/) organized by [Kozminski Business Hub](https://kozminskihub.com/) with partnership with [Żabka](https://zabkagroup.com/).
-
-## In free time
-
-Since 2014 I serve as a scout leader in [the Polish Scouting and Guiding Association](https://zhp.pl/) where I've organized summer camps for youth, served as a leader of many projects and run multiple successful actions and assemblies.
